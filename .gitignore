@@ -19,3 +19,9 @@ reference/
 
 # Codex temp files
 codex-prompt.md
+.codex-*.md
+
+# Build artifacts
+tsconfig.tsbuildinfo
+playwright-report/
+test-results/
