@@ -1,0 +1,37 @@
+.presetSelector {
+  display: grid;
+  gap: var(--sp-sm);
+}
+
+.presetSelectorHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-md);
+}
+
+.presetSelectorLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--c-text);
+}
+
+.presetSelectorInput {
+  width: 100%;
+}
+
+.presetManageButton {
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--c-accent);
+  border-color: rgba(5,150,105,.25);
+  background: var(--c-accent-bg);
+}
+
+.presetManageButton:hover {
+  background: rgba(5,150,105,.20);
+  border-color: var(--c-accent);
+}

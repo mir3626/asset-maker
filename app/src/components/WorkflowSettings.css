@@ -1,0 +1,41 @@
+.workflowSettings {
+  display: grid;
+  gap: var(--sp-md);
+  padding: var(--sp-md);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-surface);
+}
+
+.workflowSettingsField {
+  display: grid;
+  gap: 6px;
+  color: var(--c-text-dim);
+  font-size: 14px;
+}
+
+.workflowSettingsField input,
+.workflowSettingsField select {
+  min-height: 42px;
+  padding: 10px 14px;
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+  background: var(--c-raised);
+  color: var(--c-text);
+  font-family: var(--font-body);
+  font-size: 14px;
+  transition: border-color 150ms var(--ease);
+}
+
+.workflowSettingsField input:focus,
+.workflowSettingsField select:focus {
+  outline: none;
+  border-color: var(--c-accent);
+  box-shadow: 0 0 0 3px var(--c-accent-bg);
+}
+
+.workflowSettingsEmpty {
+  margin: 0;
+  font-size: 14px;
+  color: var(--c-text-faint);
+}

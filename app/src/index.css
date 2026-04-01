@@ -1,0 +1,94 @@
+/* ── Design Tokens (dark adaptation of Verdana Health) ── */
+:root {
+  /* ── Colors ── */
+  --c-bg:        #0F1219;
+  --c-surface:   #1A1F2B;
+  --c-raised:    #232936;
+  --c-border:    #2E3544;
+  --c-border-lt: #3B4455;
+  --c-text:      #E2E8F0;
+  --c-text-dim:  #94A3B8;
+  --c-text-faint:#64748B;
+  --c-accent:    #059669;
+  --c-accent-h:  #10B981;
+  --c-accent-bg: rgba(5,150,105,.12);
+  --c-ok:        #22C55E;
+  --c-ok-bg:     rgba(34,197,94,.12);
+  --c-warn:      #EAB308;
+  --c-warn-bg:   rgba(234,179,8,.12);
+  --c-err:       #EF4444;
+  --c-err-bg:    rgba(239,68,68,.12);
+  --c-info:      #0EA5E9;
+  --c-info-bg:   rgba(14,165,233,.12);
+
+  /* ── Spacing (8px base) ── */
+  --sp-xs:  4px;
+  --sp-sm:  8px;
+  --sp-md:  16px;
+  --sp-lg:  24px;
+  --sp-xl:  32px;
+  --sp-2xl: 48px;
+  --sp-3xl: 64px;
+
+  /* ── Border Radius ── */
+  --radius-sm:   4px;
+  --radius:      8px;
+  --radius-md:   12px;
+  --radius-lg:   16px;
+  --radius-full: 9999px;
+
+  /* ── Elevation (dark-adapted) ── */
+  --shadow-sm:  0 1px 3px rgba(0,0,0,.40);
+  --shadow:     0 2px 6px rgba(0,0,0,.50);
+  --shadow-md:  0 4px 16px rgba(0,0,0,.55);
+  --shadow-lg:  0 8px 32px rgba(0,0,0,.65);
+
+  /* ── Transition ── */
+  --ease: cubic-bezier(.25,.46,.45,.94);
+
+  /* ── Typography ── */
+  --font-heading: "Plus Jakarta Sans", "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-body:    "DM Sans", "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", system-ui, sans-serif;
+  --font-mono:    "Fira Code", "JetBrains Mono", "Cascadia Code", monospace;
+}
+
+/* ── Reset ── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+  background: var(--c-bg);
+  color: var(--c-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+code, pre, .mono {
+  font-family: var(--font-mono);
+}
+
+/* ── Scrollbar (Chromium) ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--c-border-lt);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--c-text-faint); }
+
+/* ── Selection ── */
+::selection {
+  background: var(--c-accent);
+  color: #fff;
+}

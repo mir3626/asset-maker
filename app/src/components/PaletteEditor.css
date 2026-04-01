@@ -1,0 +1,96 @@
+.paletteEditor {
+  display: grid;
+  gap: var(--sp-sm);
+}
+
+.paletteEditorList {
+  display: grid;
+  gap: var(--sp-sm);
+}
+
+.paletteEditorSwatchCard {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-sm);
+}
+
+.paletteEditorSwatch {
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--c-border-lt);
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.paletteEditorValue {
+  min-width: 5.5rem;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  padding: 6px var(--sp-sm);
+  background: var(--c-raised);
+  color: var(--c-text);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+}
+
+.paletteEditorValue:focus {
+  outline: none;
+  border-color: var(--c-accent);
+  box-shadow: 0 0 0 3px var(--c-accent-bg);
+}
+
+.paletteEditorControls {
+  display: flex;
+  align-items: end;
+  gap: var(--sp-sm);
+}
+
+.paletteEditorRecommendations {
+  display: grid;
+  gap: var(--sp-sm);
+}
+
+.paletteEditorRecommendationsList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(28px, 28px));
+  gap: var(--sp-sm);
+}
+
+.paletteEditorRecommendation {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--c-border-lt);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: transform 100ms var(--ease);
+}
+
+.paletteEditorRecommendation:hover {
+  transform: scale(1.15);
+}
+
+/* Action buttons */
+.paletteEditorControls button {
+  color: var(--c-accent);
+  border-color: rgba(5,150,105,.25);
+  background: var(--c-accent-bg);
+}
+
+.paletteEditorControls button:hover {
+  background: rgba(5,150,105,.20);
+  border-color: var(--c-accent);
+}
+
+/* Remove buttons */
+.paletteEditorSwatchCard button {
+  color: var(--c-err);
+  border-color: transparent;
+  background: transparent;
+  padding: var(--sp-xs) var(--sp-sm);
+  font-size: 12px;
+}
+
+.paletteEditorSwatchCard button:hover {
+  background: var(--c-err-bg);
+  border-color: var(--c-err);
+}

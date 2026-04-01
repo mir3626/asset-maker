@@ -9,7 +9,7 @@
 | Provider | Sprint 역할 | 명령어 |
 |----------|-------------|--------|
 | `claude-opus` | Orchestrator, Planner, Evaluator | `claude -p "{prompt}"` |
-| `codex` | Generator | `codex exec --json "{prompt}"` |
+| `codex` | Generator | `/codex:rescue "{prompt}"` (플러그인) 또는 `codex exec --json "{prompt}"` (레거시) |
 
 ## 템플릿형 인자 치환
 

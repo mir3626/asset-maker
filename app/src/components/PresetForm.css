@@ -1,0 +1,74 @@
+.presetForm {
+  display: grid;
+  gap: var(--sp-md);
+}
+
+.presetForm label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--c-text-dim);
+}
+
+.presetForm input,
+.presetForm select,
+.presetForm textarea {
+  min-height: 36px;
+  padding: var(--sp-sm) 12px;
+  background: var(--c-raised);
+  color: var(--c-text);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: 14px;
+  transition: border-color 150ms var(--ease);
+}
+
+.presetForm input:focus,
+.presetForm select:focus,
+.presetForm textarea:focus {
+  outline: none;
+  border-color: var(--c-accent);
+  box-shadow: 0 0 0 3px var(--c-accent-bg);
+}
+
+.presetFormGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-md);
+}
+
+.presetFormCheckbox {
+  display: flex !important;
+  align-items: center;
+  flex-direction: row;
+  gap: var(--sp-sm);
+  font-size: 14px;
+  color: var(--c-text);
+}
+
+.presetFormCheckbox input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--c-accent);
+  border-radius: var(--radius-sm);
+}
+
+.presetFormActions {
+  display: flex;
+  gap: var(--sp-sm);
+  padding-top: var(--sp-sm);
+}
+
+.presetFormActions button:first-child {
+  min-height: 42px;
+  background: var(--c-accent);
+  color: #fff;
+  border-color: transparent;
+  font-weight: 600;
+}
+
+.presetFormActions button:first-child:hover {
+  background: var(--c-accent-h);
+}

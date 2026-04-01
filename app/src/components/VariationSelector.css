@@ -1,0 +1,56 @@
+.variationSelector {
+  display: grid;
+  gap: var(--sp-md);
+  padding: var(--sp-md);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-surface);
+}
+
+.variationSelectorHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-md);
+  font-size: 14px;
+  color: var(--c-text-dim);
+}
+
+.variationSelectorCount {
+  min-width: 28px;
+  padding: 2px 10px;
+  border-radius: var(--radius-full);
+  background: var(--c-accent-bg);
+  color: var(--c-accent);
+  text-align: center;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.variationSelectorButtons {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--sp-xs);
+}
+
+.variationSelectorButton {
+  padding: var(--sp-sm) var(--sp-md);
+  font-size: 14px;
+  text-align: center;
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+  background: var(--c-surface);
+  color: var(--c-text);
+  transition: border-color 150ms var(--ease), background 150ms var(--ease);
+}
+
+.variationSelectorButton:hover {
+  background: var(--c-border);
+}
+
+.variationSelectorButton.isActive {
+  border-color: var(--c-accent);
+  background: var(--c-accent-bg);
+  color: var(--c-accent);
+  box-shadow: none;
+}

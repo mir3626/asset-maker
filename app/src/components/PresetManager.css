@@ -1,0 +1,94 @@
+.presetManagerBackdrop {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--sp-xl);
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  z-index: 10;
+}
+
+.presetManager {
+  width: min(44rem, 100%);
+  max-height: 85vh;
+  overflow: auto;
+  padding: var(--sp-lg);
+  background: var(--c-surface);
+  color: var(--c-text);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+}
+
+.presetManagerHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-md);
+  margin-bottom: var(--sp-md);
+  padding-bottom: var(--sp-md);
+  border-bottom: 1px solid var(--c-border);
+}
+
+.presetManagerHeader h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.presetManagerListView {
+  display: grid;
+  gap: var(--sp-md);
+}
+
+.presetManagerList {
+  display: grid;
+  gap: var(--sp-sm);
+}
+
+.presetManagerItem {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: var(--sp-md);
+  padding: var(--sp-md);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+  background: var(--c-raised);
+  transition: border-color 150ms var(--ease);
+}
+
+.presetManagerItem:hover {
+  border-color: var(--c-border-lt);
+}
+
+.presetManagerActions {
+  display: flex;
+  gap: var(--sp-sm);
+}
+
+.presetManagerActions button {
+  padding: var(--sp-xs) 10px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--c-accent);
+  border-color: rgba(5,150,105,.20);
+}
+
+.presetManagerActions button:hover {
+  background: var(--c-accent-bg);
+  border-color: var(--c-accent);
+}
+
+/* Destructive delete button */
+.presetManagerActions button:last-child {
+  color: var(--c-err);
+  border-color: rgba(239,68,68,.20);
+}
+
+.presetManagerActions button:last-child:hover {
+  background: var(--c-err-bg);
+  border-color: var(--c-err);
+}

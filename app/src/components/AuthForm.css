@@ -1,0 +1,103 @@
+.auth-form-backdrop {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--sp-lg);
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(4px);
+  z-index: 10;
+}
+
+.auth-form-modal {
+  width: min(100%, 400px);
+  background: var(--c-surface);
+  color: var(--c-text);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+}
+
+.auth-form-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sp-md) var(--sp-md) 0;
+}
+
+.auth-form-header h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.auth-form-close,
+.auth-form-toggle {
+  background: transparent;
+  border-color: transparent;
+  color: var(--c-accent);
+  padding: var(--sp-xs) var(--sp-sm);
+  font-size: 14px;
+}
+
+.auth-form-close:hover,
+.auth-form-toggle:hover {
+  color: var(--c-accent-h);
+  background: var(--c-accent-bg);
+}
+
+.auth-form-body {
+  display: grid;
+  gap: var(--sp-md);
+  padding: var(--sp-md);
+}
+
+.auth-form-field {
+  display: grid;
+  gap: 6px;
+}
+
+.auth-form-field label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--c-text-dim);
+}
+
+.auth-form-field input {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 14px;
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+  background: var(--c-raised);
+  color: var(--c-text);
+  font-family: var(--font-body);
+  font-size: 14px;
+  transition: border-color 150ms var(--ease);
+}
+
+.auth-form-field input:focus {
+  outline: none;
+  border-color: var(--c-accent);
+  box-shadow: 0 0 0 3px var(--c-accent-bg);
+}
+
+.auth-form-error {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--c-err);
+}
+
+.auth-form-body button[data-testid="auth-submit"] {
+  min-height: 42px;
+  background: var(--c-accent);
+  color: #fff;
+  border-color: transparent;
+  font-weight: 600;
+}
+
+.auth-form-body button[data-testid="auth-submit"]:hover {
+  background: var(--c-accent-h);
+}

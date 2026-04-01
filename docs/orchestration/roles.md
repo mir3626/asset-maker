@@ -5,6 +5,20 @@
 모든 개발은 Sprint 단위로 진행한다. Sprint마다 3개의 독립적인 sub-agent가 생성되며,
 Sprint 종료 시 소멸한다. 이를 통해 대용량 context 유지 없이 효율적으로 작업한다.
 
+## 역할별 모델 배정 (CRITICAL — 반드시 준수)
+
+| 역할 | 모델 | 상주 여부 | 책임 |
+|------|------|-----------|------|
+| **Orchestrator** | **Opus** (메인 대화) | 상주 | Sprint 생명주기 관리, 사용자 소통, context 전달, 보고서 |
+| **Planner** | **Opus** (sub-agent) | Sprint 내 | "무엇을(WHAT)" 정의 + 완료 체크리스트 작성 |
+| **Generator** | **Codex** (sub-agent) | Sprint 내 | 체크리스트 기반 코드 구현 (HOW는 Generator 재량) |
+| **Evaluator** | **Opus** (sub-agent) | Sprint 내 | 체크리스트 기준 합격/불합격 판정 |
+
+> **CRITICAL**: Opus(Orchestrator)는 직접 소스코드(.ts, .tsx, .css 등)를 Edit/Write하지 않는다.
+> 모든 코드 구현은 반드시 Codex sub-agent를 생성하여 위임한다.
+> 문서(.md), 보고서, 설정 파일 등 비코드 파일만 Opus가 직접 작성할 수 있다.
+> 이 규칙은 context 압축/세션 전환과 무관하게 항상 적용된다.
+
 ## Roles
 
 ### Orchestrator (메인 대화, 상주)

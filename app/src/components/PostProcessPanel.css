@@ -1,0 +1,122 @@
+.postProcessPanel {
+  display: grid;
+  gap: var(--sp-md);
+  padding: var(--sp-lg);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-md);
+  background: var(--c-surface);
+}
+
+.postProcessPanelControls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-md);
+  align-items: end;
+}
+
+.postProcessPanel label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--c-text-dim);
+}
+
+.postProcessPanel select,
+.postProcessPanel button {
+  min-height: 36px;
+  padding: 6px 14px;
+  border-radius: var(--radius);
+  border: 1px solid var(--c-border);
+  background: var(--c-raised);
+  color: var(--c-text);
+  font-family: var(--font-body);
+  font-size: 14px;
+  transition: border-color 150ms var(--ease), background 150ms var(--ease);
+}
+
+.postProcessPanel select:focus {
+  outline: none;
+  border-color: var(--c-accent);
+  box-shadow: 0 0 0 3px var(--c-accent-bg);
+}
+
+.postProcessPanel button:hover {
+  background: var(--c-border);
+}
+
+.postProcessPanel button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.postProcessPanelControls button[data-testid="post-process-apply"] {
+  min-width: 100px;
+}
+
+.postProcessPreview {
+  display: grid;
+  gap: var(--sp-md);
+}
+
+.postProcessPreview img {
+  width: 100%;
+  max-width: 512px;
+  border-radius: var(--radius);
+  border: 1px solid var(--c-border);
+  background: var(--c-bg);
+  image-rendering: pixelated;
+}
+
+.paletteSection {
+  display: grid;
+  gap: var(--sp-sm);
+}
+
+.paletteSwatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-sm);
+}
+
+.postProcessPanel .paletteSwatch {
+  width: 28px;
+  height: 28px;
+  min-height: 28px;
+  padding: 0;
+  border: 1px solid var(--c-border-lt);
+  border-radius: var(--radius-sm);
+}
+
+.postProcessFeedback {
+  height: 18px;
+  overflow: hidden;
+  font-size: 12px;
+  color: var(--c-ok);
+}
+
+.postProcessActionRow {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-xs);
+}
+
+.postProcessDownloadLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  min-width: 36px;
+  padding: 8px;
+  background: var(--c-raised);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+  color: var(--c-accent);
+  text-decoration: none;
+  transition: background 150ms var(--ease), border-color 150ms var(--ease);
+}
+
+.postProcessDownloadLink:hover {
+  background: rgba(5,150,105,.20);
+  border-color: var(--c-accent);
+}

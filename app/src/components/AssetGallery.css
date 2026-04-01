@@ -1,0 +1,116 @@
+.assetGallery {
+  display: grid;
+  gap: var(--sp-md);
+}
+
+.assetGallery h2 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--c-text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.assetGalleryGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(108px, 1fr));
+  gap: var(--sp-sm);
+}
+
+.assetGalleryEmpty {
+  margin: 0;
+  font-size: 14px;
+  color: var(--c-text-faint);
+}
+
+.assetThumbnailCard {
+  display: grid;
+  gap: var(--sp-sm);
+}
+
+.assetThumbnailButton {
+  display: block;
+  position: relative;
+  padding: 0;
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color 150ms var(--ease), box-shadow 150ms var(--ease);
+}
+
+.assetThumbnailButton:hover {
+  border-color: var(--c-accent);
+  box-shadow: var(--shadow-sm);
+}
+
+.assetThumbnailButton img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.assetCardActions {
+  display: flex;
+  gap: var(--sp-xs);
+}
+
+.assetSpriteButton,
+.assetDeleteButton {
+  flex: 1;
+  padding: var(--sp-xs) 6px;
+  font-size: 11px;
+  min-height: 28px;
+  background: transparent;
+  border-color: transparent;
+}
+
+.assetSpriteButton {
+  color: var(--c-accent);
+}
+
+.assetSpriteButton:hover {
+  background: var(--c-accent-bg);
+  border-color: var(--c-accent);
+}
+
+.assetDeleteButton {
+  color: var(--c-err);
+}
+
+.assetDeleteButton:hover {
+  background: var(--c-err-bg);
+  border-color: var(--c-err);
+}
+
+.assetBadges {
+  position: absolute;
+  bottom: 4px;
+  left: 4px;
+  display: flex;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+
+.assetBadge {
+  display: inline-block;
+  padding: 1px 5px;
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1.4;
+  border-radius: 3px;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.3);
+}
+
+.assetBadgeColor {
+  color: #fff;
+  background: rgba(139, 92, 246, 0.85);
+}
+
+.assetBadgeSize {
+  color: #fff;
+  background: rgba(14, 165, 233, 0.85);
+}
